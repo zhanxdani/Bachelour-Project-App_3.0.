@@ -1,0 +1,19 @@
+station_id,station_name,basin,lat,lon,catchment_area_km2,mean_slope_deg,agri_pct,forest_pct,urban_pct,dist_to_settlement_km,data_status
+BEC01,Becva - Valasske Mezirici,Becva,49.4717,17.9711,1130.9,1.47,53.9,29.4,12.1,7.81,demo
+BEC02,Becva - Jablunka,Becva,49.3852,17.95,748.1,2.85,50.0,42.5,3.2,7.43,demo
+BEC03,Becva - Vsetin,Becva,49.3387,17.9962,402.2,3.77,45.0,44.0,6.7,0.7,demo
+BEC04,Becva - Teplice n. Becvou,Becva,49.532,17.7405,599.5,5.85,51.2,34.7,9.9,7.17,demo
+BEC05,Becva - Hranice,Becva,49.5481,17.7346,117.9,1.77,58.9,19.7,8.1,5.53,demo
+BEC06,Becva - Lipnik n. Becvou,Becva,49.5273,17.5867,624.2,3.35,45.1,46.0,4.9,1.68,demo
+BEC07,Becva - Osek n. Becvou,Becva,49.5142,17.533,1088.2,3.19,26.5,33.8,4.9,6.69,demo
+BEC08,Becva - Prerov,Becva,49.4553,17.4509,1297.4,2.94,55.0,25.6,12.8,2.45,demo
+BEC09,Becva - Troubky,Becva,49.4308,17.3487,61.4,4.93,54.1,17.0,4.6,5.39,demo
+BEC10,Becva - Tovacov (mouth),Becva,49.4197,17.2905,931.5,1.7,47.1,41.8,6.8,1.09,demo
+CHU01,Chu - Kochkor area,Chu,42.22,75.76,1235.7,8.35,40.1,12.8,11.7,4.52,demo
+CHU02,Chu - Orto-Tokoy,Chu,42.31,75.95,726.9,4.15,35.2,9.0,1.6,3.39,demo
+CHU03,Chu - Kemin,Chu,42.785,75.69,486.1,4.94,48.4,7.4,2.1,5.36,demo
+CHU04,Chu - Tokmok,Chu,42.841,75.3,679.9,10.14,35.1,20.0,13.6,1.5,demo
+CHU05,Chu - Ivanovka,Chu,42.889,74.97,765.9,3.61,11.0,4.1,14.7,4.11,demo
+CHU06,Chu - Bishkek east,Chu,42.91,74.7,640.6,5.02,16.9,18.0,9.5,5.12,demo
+CHU07,Chu - Bishkek west,Chu,42.93,74.45,1540.9,11.09,26.3,4.0,3.2,5.66,demo
+CHU08,Chu - Belovodskoe,Chu,42.83,74.1,1161.2,6.49,22.0,24.3,15.8,2.32,demo

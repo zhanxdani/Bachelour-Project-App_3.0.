@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# large / restricted raw data stays out of GitHub (see brief, section 9)
+data/raw/
+data/processed/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
